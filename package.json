@@ -1,0 +1,24 @@
+{
+  "name": "webpulse-deploy-automation",
+  "version": "1.0.0",
+  "description": "One double-click static site deployment: pre-deploy checks, GitHub backup and Cloudflare Pages release with Wrangler.",
+  "scripts": {
+    "verifier": "node scripts/verifier-site.js",
+    "deploy": "node deploy.js"
+  },
+  "keywords": [
+    "cloudflare-pages",
+    "wrangler",
+    "github",
+    "automation",
+    "deployment",
+    "windows",
+    "batch",
+    "nodejs"
+  ],
+  "author": "jcs-cloud",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^4.175.0"
+  }
+}

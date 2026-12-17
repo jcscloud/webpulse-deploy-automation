@@ -1,0 +1,8 @@
+{
+  "siteDir": "C:\\Users\\VOTRE_NOM\\Documents\\mon-site",
+  "projectName": "mon-projet-cloudflare",
+  "branch": "main",
+  "siteUrl": "https://mon-projet-cloudflare.pages.dev",
+  "maxFileMB": 25,
+  "motsInterdits": []
+}
