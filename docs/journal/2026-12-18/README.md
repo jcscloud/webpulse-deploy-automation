@@ -31,3 +31,12 @@ fourni par FormSubmit, pour que les robots ne puissent pas récupérer l'adresse
 
 **Leçon.** Toujours tester un formulaire de bout en bout après la mise en ligne, et surveiller le dossier spam
 pour les mails de service (activation, vérification).
+
+## 3. Jeu Roblox v7.0.1 : installation, test et publication
+
+- Vérification avant installation : les 2 scripts compilent (`luau-compile`), aucune variable globale inconnue (`luau-analyze`), différences limitées par rapport à la v7.0.
+- Installation dans Roblox Studio (import des scripts), test en mode Play sur PC, puis publication (version 19 sur Roblox).
+- Résultat du test PC : montée en selle sans erreur, la monture avance ; en selle, seuls les boutons utiles restent affichés ; aucune erreur dans la console.
+- Reste à tester sur téléphone : collisions contre les maisons et les arbres, saut et double saut, joystick fixe, compte à rebours des compétences.
+
+![Test en selle v7.0.1](03-roblox-v701-test-selle.jpg)
