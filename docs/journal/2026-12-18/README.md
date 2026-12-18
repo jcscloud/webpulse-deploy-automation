@@ -31,3 +31,25 @@ fourni par FormSubmit, pour que les robots ne puissent pas récupérer l'adresse
 
 **Leçon.** Toujours tester un formulaire de bout en bout après la mise en ligne, et surveiller le dossier spam
 pour les mails de service (activation, vérification).
+
+## 3. Résultat : les demandes de devis arrivent directement par e-mail ✅
+
+Après le clic sur « ACTIVATE FORM », FormSubmit confirme que le formulaire du site est actif :
+
+![Formulaire activé](04-formulaire-active.jpg)
+
+Envoi test depuis `webpulse-studio.pages.dev` : la demande (nom, téléphone, commerce, formule, message) arrive
+**automatiquement** dans la boîte pro de Webpulse, sans serveur ni back-end à maintenir. Le numéro utilisé est fictif.
+
+![Demande de devis reçue par e-mail](03-devis-recu-par-email.jpg)
+
+**Chaîne complète :** visiteur → formulaire du site (Cloudflare Pages) → requête JSON vers l'API FormSubmit → e-mail
+formaté dans la boîte de réception, en quelques secondes.
+
+## 4. Même automatisation pour un site client : Vision-Métal
+
+- Le formulaire et le chatbot de devis du site Vision-Métal envoient les demandes **directement à l'adresse du client**,
+  séparément de Webpulse.
+- Correctif : si l'envoi échoue, le site n'ouvre plus de force l'application mail du visiteur (cela affichait une page
+  vide sur certains ordinateurs) ; il propose à la place un lien « envoyer par e-mail » et le numéro à appeler.
+- Activation : un envoi test depuis le vrai site déclenche le mail d'activation, que le client valide une seule fois.

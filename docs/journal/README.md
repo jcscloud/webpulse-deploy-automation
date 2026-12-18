@@ -5,5 +5,5 @@ Les données personnelles (téléphone, e-mail, clés) sont masquées avant tout
 
 | Date | Sujet |
 |------|-------|
-| 2026-12-18 | [Accès GitHub limité à un dépôt + diagnostic du formulaire de contact Webpulse](2026-12-18/README.md) |
+| 2026-12-18 | [Accès GitHub limité + formulaire de devis Webpulse réparé : les demandes arrivent par e-mail](2026-12-18/README.md) |
 | 2026-12-18 | [Jeu Roblox : HUD, caméra, monture en double](../bugs/roblox-hud-camera/POSTMORTEM.md) |
