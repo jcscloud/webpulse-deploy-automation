@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.env
+# configuration personnelle (chemins du PC) : on publie seulement l'exemple
+deploy.config.json
+# scripts et journaux locaux
+publier-sur-github.bat
+corriger-github.bat
+test-deploy.bat
+journal-deploy.txt
